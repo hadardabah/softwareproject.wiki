@@ -11,7 +11,7 @@ This document will facilitate the organization of the project, the division of w
 | ------------- | ------------- | 
 | login  | Manager and Coordinator have to enter email and password to get into the website  | 
 | Add more fields  | Only the manager have the option to add fields to drop down lists  | 
-| Manage budgets  | Only the manager have the option to enter to the budgets screen  | 
+| Manage budgets  | Only the manager have the option to enter to the budgets screen and add there details  | 
 | Enter a catalog event  | Describes the option to fill out an event details and add it to the repository  |
 | Human Resource Management  | Describes the option to fill out an employee details and add it to the repository  |
 | Manage reports  | Describes the option to track the schedule of events, buildings, personnel, budget and suppliers  |
