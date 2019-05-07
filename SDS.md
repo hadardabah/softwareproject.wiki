@@ -3,7 +3,8 @@
 
 ***
 ## Introduction
-This document will describe the software architecture and design of 'Modi'in Illit' project, an events management software. The main of this document is to bring us into deeply understanding of the software we are going to program.
+This document will describe the software architecture and design of 'Modi'in Illit' project, an events management software. The main goal of this document is to bring us into deeply understanding of the software we are going to program.
+This document will facilitate the organization of the project, the division of work between the group members and the transfer the ideas stands behind the project.
 ***
 ## Main Product Features & Capabilities
 ![](http://www.up2me.co.il/images/98979020.jpg)
