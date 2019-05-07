@@ -14,8 +14,8 @@ This document will facilitate the organization of the project, the division of w
 | Manage budgets  | Only the manager have the option to enter to the budgets screen  | 
 | Enter a catalog event  | Describes the option to fill out an event details and add it to the repository  |
 | Human Resource Management  | Describes the option to fill out an employee details and add it to the repository  |
-| Manage reports  |   |
-| Monitoring infrastructure data  |   |
+| Manage reports  | Describes the option to track the schedule of events, buildings, personnel, budget and suppliers  |
+| Monitoring infrastructure data  | Describes the option to track the equipment needed for each event  |
 ***
 ## Main Product Features & Capabilities
 ![](http://www.up2me.co.il/images/98979020.jpg)
