@@ -17,8 +17,8 @@ This document will facilitate the organization of the project, the division of w
 | Manage reports  | Describes the option to track the schedule of events, buildings, personnel, budget and suppliers  |
 | Monitoring infrastructure data  | Describes the option to track the equipment needed for each event  |
 ***
-## Main Product Features & Capabilities
-
+## Architecture Diagram
+![](http://www.up2me.co.il/images/49964082.jpg)
 ***
 
 ## Risk Management
