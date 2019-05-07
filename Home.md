@@ -1,4 +1,4 @@
-![](http://www.up2me.co.il/images/17351158.jpg)
+![](http://www.up2me.co.il/images/13138256.jpg)
 ***
 The Modi'in Illit municipality has a department that handles ongoing maintenance of databases on various events in the city.
 Today, all events in the city are managed by coordinators that enter all the information into Excel tables, what causes overlaps of information resulting from, for example, typing errors and other human errors. All of this makes it very difficult to manage events.
