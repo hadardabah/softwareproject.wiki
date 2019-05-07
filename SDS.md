@@ -16,7 +16,9 @@ We want to create a system that will make it easier for the coordinators to do t
 | Sort by priority  | Description of risk | Owner | Possible Impact | (%) Prob  | Impact (L,M,H,VH) | Risk Code  | Mitigation Plan / Contingency Plan |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 1  | The team members are getting trouble with the framework  | All Programmers  | delays the project and will lead to poor quality product   | 90% | VH |  | All the developers will learn the framework before they start to program  |
-| 2  | There is no direct contact with the help desk of the municipality  | PO (Hadar Dabah)  | delays the project and can cause to assumptions that may be wrong  | 80% | VH | Enter your email and password | Before start programming we will try to get all the information we need about technical issues  |
+| 2  | There is no direct contact with the help desk of the municipality  | PO (Hadar Dabah)  | delays the project and can cause to assumptions that may be wrong  | 80% | VH | :EMOJICODE:.
+
+@octocat :+1: This PR looks great - it's ready to merge! :shipit: | Before start programming we will try to get all the information we need about technical issues  |
 | 3  | Lack  of availability of programmers (other jobs, studies)  | All Programmers  | Can cause delays and pressure among developers  | 75% | H |  | we will use a Kanban board  |
 | 4  | The client have lots of requirements  | All Programmers  | Focus on less important issues and cause pressure among developers  | 60% | H |  | Start dealing with the main task and then prioritize the other tasks  |
 | 5  | Unclear requirements  | PO (Hadar Dabah)  | Can cause client dissatisfaction  | 30% | H |  | keep in continuous touch with the customer  |
