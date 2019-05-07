@@ -12,7 +12,7 @@ We want to create a system that will make it easier for the coordinators to do t
 
 ***
 
-# Risk Management
+## Risk Management
 | Sort by priority  | Description of risk | Owner | Possible Impact | (%) Prob  | Impact (L,M,H,VH) | Risk Code  | Mitigation Plan / Contingency Plan |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 1  | The team members are getting trouble with the framework  | All Programmers  | delays the project and will lead to poor quality product   | 90% | VH | ![](https://placehold.it/400x90/ff0000/000000?text=IMPORTANT!) | All the developers will learn the framework before they start to program  |
