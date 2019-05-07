@@ -2,10 +2,8 @@
 # SDS - Software Design Specification
 
 ***
-## Introduction Document Goals
-The Modi'in Illit municipality has a department that handles ongoing maintenance of databases on various events in the city.
-Today, all events in the city are managed by hubs that enter all the information into the Excel tables, creating information overlaps that arise from typing mistakes and other human errors, and to messy, unmanageable information.
-We want to create a system that will make it easier for the coordinators to do their work and make it easier for the department manager to track the information in the most convenient and efficient manner.
+## Introduction
+This document will describe the software architecture and design of 'Modi'in Illit' project, an events management software. The main of this document is to bring us into deeply understanding of the software we are going to program.
 ***
 ## Main Product Features & Capabilities
 ![](http://www.up2me.co.il/images/98979020.jpg)
