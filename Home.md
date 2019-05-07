@@ -5,7 +5,7 @@ Today, all events in the city are managed by coordinators that enter all the inf
 We want to create a system that will make it easier for the coordinators to do their work and make it easier for the department manager to track the information in the most convenient and efficient manner.
 
 
-``Back to top``
+``[Back to top](https://github.com/hadardabah/SoftwareProject/wiki/Home)``
 
 Copyright (c) 2019 Racheli verechzon, hadar dabah, chen parnesa, miram  & liel.
 
