@@ -18,7 +18,6 @@ This document will facilitate the organization of the project, the division of w
 | Monitoring infrastructure data  | Describes the option to track the equipment needed for each event  |
 ***
 ## Main Product Features & Capabilities
-![](http://www.up2me.co.il/images/98979020.jpg)
 
 ***
 
