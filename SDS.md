@@ -21,7 +21,9 @@ This document will facilitate the organization of the project, the division of w
 ![](http://www.up2me.co.il/images/49964082.jpg)
 ***
 ## Class Diagram
-![](http://www.up2me.co.il/images/59018238.jpg)
+![](http://www.up2me.co.il/images/43058068.jpg)
+***
+## Persistence
 ***
 ## Risk Management
 | Sort by priority  | Description of risk | Owner | Possible Impact | (%) Prob  | Impact (L,M,H,VH) | Risk Code  | Mitigation Plan / Contingency Plan |
