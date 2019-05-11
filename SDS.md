@@ -26,13 +26,11 @@ This document will facilitate the organization of the project, the division of w
 ## Persistence
 
 ### Saving Data
-This section covers up the way we'll write data to  Firebase Realtime Database. 
-1.Write and replace data to a defined path
-2.Update some of the keys for a defined path without replacing all of the data
+This section covers up the way we'll write data to  Firebase Realtime Database.
+1. Write and replace data to a defined path.
+2. Update some of the keys for a defined path without replacing all of the data
 
-We starting by saving  the user data of team instructors and the director of Modi'in Illit. We'll store each user by a unique username. Since each user will have a unique username
-
-We'll  create a database reference to our user data. (login in the class diagram).   
+We starting by saving  the user data of team instructors and the director of Modi'in Illit. We'll store each user by a unique username. Since each user will have a unique username We'll  create a database reference to our user data. (login in the class diagram).   
 
 We will also keep the entire reporting department (finance provider, amount and amount status - ie we are in overdraft etc.) (budget in the class diagram)
 All details from the catalog of events can be changed, so we have an option for
