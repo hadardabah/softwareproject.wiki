@@ -1,7 +1,7 @@
 ## Test Plan
-Test ID|Test Descriptio |Pre Conditions	Test Steps | Test Data(inputs) | Expected Results | Actual Results | Pass / Fail
+Test ID|Test Descriptio |Pre Conditions	Test Steps | Test Data(inputs) | Expected Results | Actual Results | PASS / NOT PASS
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-A1| Unified display | Permission to access the site code | ionic/basic css and more options |same design in all pages of the web | not same design |FAIL
+A1| Unified display | Permission to access the site code | ionic/basic css and more options |same design in all pages of the web | not same design |NOT PASS
 B2 | Visual system tests | user must be in one of the pages of the web| The user will enter different values ​​as input to the fields that appear on the site | All information displayed to the user will be readable in bold black color | readable  input anf output | PASS
 C3 | input validity  Check whether the inserted input matches the customer's requirements | User must be in one of the pages of the web | The user will enter different values ​​as input to the fields that appear on the site | An error message will be issued if the user has entered incorrect values | An error message pops up as a pop-up window | NOT PASS
 D4 |	Check login functionality |	User must be in ‘/login’ page of the website |	1. Enter ‘/login’ URL  2. Enter email 3. Enter password 4. Click ‘login’ password	email: r**********v@gmail.com Password: password |	Login must be successful	 | Login successful |	PASS 
